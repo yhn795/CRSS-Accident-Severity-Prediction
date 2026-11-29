@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+config.local.py
+
+# Trained models
+*.pkl
+*.joblib
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
