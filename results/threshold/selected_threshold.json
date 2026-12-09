@@ -80,8 +80,8 @@
   ],
   "random_state": 42,
   "n_splits": 10,
-  "best_params_sha256": "04e7f5d913af45bcab025fdab70a189d56e9b699b977fba244d27d89f903d595",
-  "oof_predictions_sha256": "703897a52236cf20bfc8d98b483a379d831c73b6a4dd9d32ac72fec8f0ff7b76",
+  "best_params_sha256": "b31f3f770a10ad9e09ad36ff3d9f5d7e734fee3424446741285b00f903d3b0ae",
+  "oof_predictions_sha256": "16bee3ea42a2ececa41b11d6025c3ea0b74d63d0b4fef88e8c77161741edf08f",
   "oof_metrics": {
     "threshold": 0.42,
     "accuracy": 0.7143068137061835,

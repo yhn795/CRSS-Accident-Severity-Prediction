@@ -226,6 +226,9 @@ __marimo__/
 data/raw/
 data/processed/
 
+# Local tuning runs
+/results/retune/
+
 # Database files
 *.db
 *.sqlite
