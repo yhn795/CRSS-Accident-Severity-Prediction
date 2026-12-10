@@ -100,6 +100,7 @@ CRSS-Accident-Severity-Prediction/
 │   ├── 01_database_creation.ipynb
 │   ├── 02_data_cleaning.ipynb
 │   ├── 03_feature_aggregation.ipynb
+│   ├── 04_exploratory_data_analysis.ipynb
 │   ├── 05_model_preprocessing.ipynb
 │   ├── 06_baseline_modeling.ipynb
 │   ├── 07_redundancy_reduction.ipynb
@@ -111,6 +112,7 @@ CRSS-Accident-Severity-Prediction/
 │   ├── preprocessing.py
 │   └── reproducibility.py
 ├── results/
+│   ├── eda_graph/
 │   ├── baseline/
 │   ├── redundancy/
 │   ├── tuning/
@@ -158,6 +160,8 @@ SQLite is available through Python's built-in `sqlite3` module. The dependency l
 Obtain the 2024 CRSS Accident, Vehicle, and Person CSV files from NHTSA and place them in `data/raw/` using the lowercase filenames shown above. Open Jupyter with `python -m notebook` from the project root, or open the project in VS Code and select the environment created above. Run Notebooks 01, 02, and 03 in order to generate the SQLite database and integrated CSV. [NHTSA 2024 CRSS download](https://www.nhtsa.gov/file-downloads?p=nhtsa%2Fdownloads%2FCRSS%2F2024%2F)
 
 If `data/raw/nhtsa_crss_2024.db` already contains the `crash_full_dataset` table, proceed directly to model evaluation. To rebuild from raw data, move or back up the existing database before running Notebook 01. Notebook 01 stops when downstream tables are present.
+
+To regenerate the exploratory figures, run Notebook 04 after Notebook 03 creates `data/processed/crash_full_dataset.csv`. If the CSV is already available, run Notebook 04 directly. Figures are saved to `results/eda_graph/`.
 
 ### 3. Reproduce the reported results
 
